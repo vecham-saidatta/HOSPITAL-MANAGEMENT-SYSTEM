@@ -1,0 +1,21 @@
+patient_id,name,age,gender,contact,medical_history
+1,Rajesh Kumar,45,Male,9876543210,Diabetes Type 2 - on Metformin since 2019
+2,Priya Sharma,32,Female,9876543211,Asthma - uses inhaler as needed
+3,Amit Patel,58,Male,9876543212,Hypertension Stage 2 - on Amlodipine
+4,Sunita Devi,67,Female,9876543213,Arthritis - knee replacement scheduled
+5,Mohammad Irfan,29,Male,9876543214,No significant history
+6,Lakshmi Nair,41,Female,9876543215,Thyroid disorder - Hypothyroidism
+7,Vikram Singh,53,Male,9876543216,Coronary artery disease - stent placed 2021
+8,Ananya Gupta,25,Female,9876543217,Migraine - chronic recurrent
+9,Ravi Shankar,72,Male,9876543218,COPD Stage 3 - ex-smoker
+10,Meena Kumari,38,Female,9876543219,Gestational diabetes - resolved post delivery
+11,Suresh Babu,60,Male,9876543220,Chronic kidney disease Stage 2
+12,Deepa Menon,48,Female,9876543221,Anxiety disorder - on SSRIs
+13,Arun Joshi,35,Male,9876543222,Allergic rhinitis - seasonal
+14,Kavitha Reddy,55,Female,9876543223,Osteoporosis - on calcium supplements
+15,Nikhil Verma,42,Male,9876543224,Peptic ulcer - H. pylori treated
+16,Shalini Das,30,Female,9876543225,PCOD - under hormonal treatment
+17,Prakash Rao,65,Male,9876543226,Parkinson disease - early stage
+18,Fatima Begum,50,Female,9876543227,Breast cancer survivor - remission since 2022
+19,Harish Chandra,37,Male,9876543228,Lower back pain - disc herniation L4-L5
+20,Pooja Mishra,28,Female,9876543229,Iron deficiency anemia - on supplements

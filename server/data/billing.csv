@@ -1,0 +1,16 @@
+bill_id,patient_id,amount,payment_status,description
+1,1,2500.00,Paid,Cardiology consultation and ECG
+2,2,1200.00,Paid,General checkup and inhaler prescription
+3,3,3500.00,Pending,Hypertension management and blood tests
+4,4,45000.00,Pending,Orthopedic consultation - pre-surgery evaluation
+5,5,800.00,Paid,General health checkup
+6,6,1800.00,Paid,Thyroid panel and endocrinology consultation
+7,7,15000.00,Pending,Cardiac stress test and follow-up
+8,8,1500.00,Paid,Neurology consultation for migraine
+9,9,5500.00,Overdue,Pulmonary function test and medications
+10,10,2200.00,Paid,Gynecology checkup and lab work
+11,11,4800.00,Pending,Nephrology consultation and renal panel
+12,12,2000.00,Paid,Psychiatry session and prescription
+13,13,900.00,Paid,Dermatology allergy testing
+14,14,3200.00,Overdue,Bone density scan and supplements
+15,15,1100.00,Paid,Gastroenterology follow-up
